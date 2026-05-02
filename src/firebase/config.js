@@ -3,7 +3,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyA38kewcVeaWIUsL9ZVLWIkwmB4sQ36Z3I",
+    apiKey: "************************",
     authDomain: "sqa-assignment.firebaseapp.com",
     projectId: "sqa-assignment",
     storageBucket: "sqa-assignment.firebasestorage.app",
